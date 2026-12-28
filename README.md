@@ -12,8 +12,7 @@ Each notebook runs in the same order as its article and prints the numbers you s
 ## Running the notebooks
 
 1. Install the dependencies: `pip install torch matplotlib jupyter`
-2. Download [names.txt](https://github.com/karpathy/makemore/blob/master/names.txt) into the same folder as the notebooks.
-3. Open a notebook and run every cell from top to bottom.
+2. Open a notebook and run every cell from top to bottom.
 
 Each notebook works by itself, so you don't need to run Part 1 before Part 2.
 
