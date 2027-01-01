@@ -6,7 +6,7 @@ Each notebook runs in the same order as its article and prints the numbers you s
 
 | Part | Question | Article |
 |---|---|---|
-| 1 | How does a language model generate text? | [link] |
+| 1 | How does a language model generate text? | [link](https://noxx.substack.com/p/llm-deep-dives-part-1) |
 | 2 | How do we measure the quality of a language model? | [link] |
 
 ## Running the notebooks
